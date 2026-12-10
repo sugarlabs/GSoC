@@ -107,6 +107,8 @@ Note: To date, it has been pretty obvious when AI has been used, so
 don't try to hide the fact that you use it. We'll be judging you on
 the clarity, utility, and feasibility of your ideas.
 
+See [AI guidelines](https://github.com/sugarlabs/docs/blob/master/src/contributing.md#ai-guidelines-for-sugar-labs-contributions).
+
 ## Community etiquette
 
 Everyone in the community has to be polite and respectful, and

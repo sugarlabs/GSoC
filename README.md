@@ -2,12 +2,12 @@
 
 ## Shortcuts
 
-|[Ideas for 2026](Ideas-2026.md)| [Proposal Template](Template.md) | [Sugar Labs @GitHub](https://github.com/sugarlabs) |
+|[Ideas for 2027](Ideas-2027.md)| [Proposal Template](Template.md) | [Sugar Labs @GitHub](https://github.com/sugarlabs) |
 |:-------------------------:|----------------------|----------------------|
 |<a href="Ideas-2026.md">![](assets/gsoc-square.png)</a> | <a href="Template.md">![](assets/template.png)</a> | <a href="https://github.com/sugarlabs">![](assets/github.png)</a> |
 
-
 ## Introduction
+
 Google Summer of Code is a *global program focused on bringing
 more student developers into open source software development*.
 See [how it works](https://summerofcode.withgoogle.com/how-it-works).
@@ -31,14 +31,15 @@ Our archives of GSoC Projects:
 [2022](archives/Ideas-2022.md) |
 [2023](archives/Ideas-2023.md) |
 [2024](archives/Ideas-2024.md) |
-[2025](archives/Ideas-2025.md)
+[2025](archives/Ideas-2025.md) |
+[2026](archives/Ideas-2026.md)
 
 ## Want to work with us ?
 
 Please get involved.  Familiarise yourself with our code, by
 reporting and fixing bugs.
 
-See our [ideas](Ideas-2026.md) page.  We would love to hear
+See our [ideas](Ideas-2027.md) page.  We would love to hear
 your own ideas as well.
 
 You may use our [proposal template](Template.md) or your own.
@@ -54,6 +55,7 @@ In addition to the [Google Summer of Code requirements for a proposal](https://g
 For students who wish to be able to delete their proposal after failing to win a project, please do not post it on our mailing list.  Our decisions will be based on the contents of the final PDF proposal and our interactions with the student.
 
 ## How to talk to us ?
+
 We use the
 [sugar-devel@](https://lists.sugarlabs.org/mailman3/lists/sugar-devel.lists.sugarlabs.org/)
 mailing list for communication. Join to participate in the discussion
@@ -75,6 +77,7 @@ with many different
 [programming languages and libraries](https://github.com/sugarlabs/docs/blob/master/src/languages.md).
 
 ## Getting Help
+
 Got a problem? Ask your mentors, ask other students, or ask the
 Sugar Labs community.
 
@@ -94,7 +97,18 @@ about students. When communicating widely, be sure to;
    but bad guidance on how they think a task is judged. Always
    consult with your mentors as well.
 
+## Use of AI
+
+You are welcome to use AI to help you with your proposal, but:
+- You must declare that you used AI and;
+- Explain how and why you used AI.
+
+Note: To date, it has been pretty obvious when AI has been used, so
+don't try to hide the fact that you use it. We'll be judging you on
+the clarity, utility, and feasibility of your ideas.
+
 ## Community etiquette
+
 Everyone in the community has to be polite and respectful, and
 consider everyone else a member of a team and not a competitor.
 

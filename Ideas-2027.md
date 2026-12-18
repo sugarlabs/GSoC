@@ -1,4 +1,4 @@
-# Google Summer of Code 2026 Project Ideas
+# Google Summer of Code 2027 Project Ideas
 
 
 ------------

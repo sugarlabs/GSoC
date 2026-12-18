@@ -1,6 +1,5 @@
 # Google Summer of Code 2027 Project Ideas
 
-
 ------------
 
 ## IDEA TITLE

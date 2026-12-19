@@ -1,4 +1,4 @@
-# Google Summer of Code 2026 Project Ideas
+# Google Summer of Code 2027 Project Ideas
 
 * [Sugar Labs and the Life Sciences](#sugar-labs-and-the-life-sciences)
 * [Music Blocks for Small Devices](#music-blocks-for-small-devices)

@@ -1,6 +1,197 @@
 # Google Summer of Code 2027 Project Ideas
 
+* [Sugar Labs and the Life Sciences](#sugar-labs-and-the-life-sciences)
+* [Music Blocks for Small Devices](#music-blocks-for-small-devices)
+* [Music Blocks Visualizer](#music-blocks-visualizer)
+* [Music Blocks Advanced Examples](#music-blocks-advanced-examples)
+* [Music Blocks Maintenance](#music-blocks-maintenance)
+* [Music Blocks Graphics](#music-blocks-graphics)
+
 ------------
+
+## Sugar Labs and the Life Sciences
+
+**Prerequisites**
+ - Proficiency in **JavaScript** and/or **Python**
+ - Proficiency with Music Blocks and/or Sugar Activity development
+ - Familiarity with Constructionism and Papert's Microworlds
+
+**Description**<br>
+
+There is little overlap between Sugar activities and the life
+sciences, and yet the life sciences could definitely be a rich venue
+for "things to think with". "You cannot think about thinking without
+thinking about thinking about something", so why not think about
+something as fundamental and import as health and well being?
+
+We have few underdeveloped candidate ideas, such as the nutrition
+plugin that runs in the Sugar Turtle Blocks activity and in Music
+Blocks. But we are open to your project ideas.
+
+**Project Length**: **350** hours<br>
+
+**Difficulty**: **Hard**<br>
+
+**Coding Mentors**: [Walter Bender](https://github.com/walterbender/)
+
+------------
+
+## Music Blocks for Small Devices
+
+**Prerequisites**
+ - Proficiency in **JavaScript**
+ - Proficiency with Music Blocks
+
+**Description**<br>
+
+The Music Blocks UX was designed for desktop environments. Although it
+works pretty well on tablet devices, the experience on a phone or
+other small touch device is an embarassment. In the past, we've
+disable editing on small devices to maintain some dignity. But the
+phone has become the primary vehicle through which many of our users
+(or potential users) have access to computing.
+
+This project is to design a new UX for Music Blocks for small
+devices. It is TBD whether or not this entails a separate application
+or modifications to the existing UX.
+
+**Project Length**: **350** hours<br>
+
+**Difficulty**: **Hard**<br>
+
+**Coding Mentors**: [Walter Bender](https://github.com/walterbender/)
+
+**Design Mentors**: [Devin Ulibarri](https://github.com/pikurasa/)
+
+------------
+
+## Music Blocks Visualizer
+
+**Prerequisites**
+ - Proficiency in **JavaScript**
+ - Proficiency with Music Blocks
+
+**Description**<br>
+
+One of the long standing issues with the Music Blocks UX has been
+"seeing the forest for the trees." One can get lost in a long chain of
+blocks and lose sight of your overall composition. It is especially
+problematic when dealing with multiple voices (mice) that need to
+operate in sync with each other.
+
+The idea behind this project is to build a new visualizer widget to
+allow our users to see what is happening with their project as it
+performs. Several ideas have been kicked around, such as displaying a
+real-time score of the performance, with indicators of Music Blocks
+features such as graphics, and a way to go back and forth between the
+score and the blocks themselves. But we are open to other approaches
+as well (and whereas reading sheet music is not a skill every user has
+developed, it would make sense to include alternative representations
+as well. Looking forward to hearing your ideas.
+
+**Project Length**: **150** hours<br>
+
+**Difficulty**: **Medium**<br>
+
+**Coding Mentors**: [Walter Bender](https://github.com/walterbender/)
+
+**Design Mentors**: [Devin Ulibarri](https://github.com/pikurasa/)
+
+------------
+
+## Music Blocks Advanced Examples
+
+**Prerequisites**
+ - Proficiency in **Music Blocks** programming
+ - Knowledge of Music Pedogogy
+
+**Description**<br>
+
+While we have a large number of example projects (just shy of 150), we a light in three areas: (1) example projects that touch on advanced features, such as temperament and mode; (2) example projects that highlight aspects of music education; and (3) fun projects that highlight the power and playfulness of Music Blocks.
+
+**Project Length**: **150** hours<br>
+
+**Difficulty**: **Medium**<br>
+
+**Coding Mentors**: [Walter Bender](https://github.com/walterbender/)
+
+**Design Mentors**: [Devin Ulibarri](https://github.com/pikurasa/)
+
+------------
+
+## Music Blocks Maintenance
+
+**Prerequisites**
+ - Experience with GitHub Actions or CI/CD platforms
+ - Experience with Docker and containerization
+ - Experience with JavaScript/Node.js testing frameworks
+ - Understanding of DevOps principles and automated deployment
+ - Familiarity with Git workflows and versioning tools
+ - Familiarity with Music Blocks
+
+**Description**<br>
+
+With the advent of AI-assisted coding, we are drowning in a flood of
+pull requests, over 350 at the time I am writing this, there is a
+improve the tooling we have in place to assist our review team.
+
+There are two extremes, neither of which is suitable for Music Blocks:
+have AI unilaterally approve or reject PRs or have a human reviewer
+unilaterally approve or reject PRs. The former fails less on technical
+merits, than on the more nuanced understanding the project: what
+features actually matter to our users is not yet an area that the AI
+tooling has demonstrated understanding. The latter fails in large part
+due to sheer volume. But also, the codebase is massive and complex and
+it is hard to anticipate the impact of even small changes.
+
+We've implemented Code Rabbit, which has been very useful in surfacing
+useful/actionable suggestions (roughly 75% are spot on). And we've
+been beefing up the CI/CD pipelines to better ensure that any code
+changes don't introduce regressions. But the burden is still too great
+on the reviwers.
+
+We need some new ideas and cleaner implementations of our PR
+processes.
+
+Release management is also impacted and should be addressed in your
+proposal.
+
+**Project Length**: **150** hours<br>
+
+**Difficulty**: **Medium**<br>
+
+**Coding Mentors**: [Walter Bender](https://github.com/walterbender/)
+  [Om Santosh Suneri](https://github.com/omsuneri)<br>
+
+-------------
+
+## Music Blocks Graphics
+
+**Prerequisites**
+ - Proficiency in **JavaScript**
+ - Proficiency with Music Blocks
+
+**Description**<br>
+
+Music Blocks has a dependency on createjs, an unmaintained graphics
+engine. We'd like to replace it with something well maintained. But
+above and beyond that, there are numerous issues with block rendering
+in Music Blocks. Perhaps the most annoying is that the blocks and
+their connections all line up on pixel boundaries so when you zoom to
+non-integer scales, the blocks don't align properly. There are also
+issues with performance -- rendering is slow -- and the fact that the
+CSS support is incomplete. This project would involve an overhaul of
+the graphics components of Music Blocks. (Note: it is OK to lean in on
+the work being done for MB-v4.)
+
+**Project Length**: **75** hours<br>
+
+**Difficulty**: **Medium**<br>
+
+**Coding Mentors**: [Walter Bender](https://github.com/walterbender/)
+
+
+-------------
 
 ## IDEA TITLE
 

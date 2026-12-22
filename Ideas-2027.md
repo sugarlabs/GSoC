@@ -2,10 +2,12 @@
 
 * [Sugar Labs and the Life Sciences](#sugar-labs-and-the-life-sciences)
 * [Music Blocks for Small Devices](#music-blocks-for-small-devices)
+* [Music Blocks for the Visually Impaired](#music-blocks-for-the-visually-imparied)
 * [Music Blocks Visualizer](#music-blocks-visualizer)
 * [Music Blocks Advanced Examples](#music-blocks-advanced-examples)
 * [Music Blocks Maintenance](#music-blocks-maintenance)
 * [Music Blocks Graphics](#music-blocks-graphics)
+* [Add real-time collaboration to Music Blocks](#add-real-time-collaboration-to-music-blocks)
 
 ------------
 
@@ -53,6 +55,35 @@ phone has become the primary vehicle through which many of our users
 
 This project is to design a new UX for Music Blocks for small
 devices. It is TBD whether or not this entails a separate application
+or modifications to the existing UX.
+
+**Project Length**: **350** hours<br>
+
+**Difficulty**: **Hard**<br>
+
+**Coding Mentors**: [Walter Bender](https://github.com/walterbender/)
+
+**Design Mentors**: [Devin Ulibarri](https://github.com/pikurasa/)
+
+------------
+
+## Music Blocks for the Visually Impaired
+
+**Prerequisites**
+ - Proficiency in **JavaScript**
+ - Proficiency with Music Blocks
+
+**Description**<br>
+
+The Music Blocks UX was designed for desktop environments. In 2026 we
+made some headway in making it Aria-compliance (using the W3C WAI-ARIA
+[Accessible Rich Internet Applications] specification to help meet web
+accessibility standards like WCAG 2.2 and Section 508.) However,
+compliance is a far cry from having an UX that is approachable for a
+blind child.
+
+This project is to design a new UX for Music Blocks for the visually
+impaired. It is TBD whether or not this entails a separate application
 or modifications to the existing UX.
 
 **Project Length**: **350** hours<br>
@@ -190,6 +221,39 @@ the work being done for MB-v4.)
 
 **Coding Mentors**: [Walter Bender](https://github.com/walterbender/)
 
+------------
+
+# Add real-time collaboration to Music Blocks
+
+**Prerequisites**<br>
+ - Experience with JavaScript
+ 
+**Description**<br>
+
+The Python version of Turtle Blocks has a collaboration mode, where
+the learner can share stacks of code and, in real time, share
+graphical output. This project is to add similar functionality to
+Music Blocks. Following the pattern of Turtle Blocks collaboration is
+pretty straight-forward. What makes this project difficult is that
+Music Blocks will require a higher degree of synchronization.
+
+Specifically, we would be working toward accomplishing the following:
+
+* Server-side data storage and proxying
+* API to syncrhonize Music Blocks projects across browsers
+* Features to perform projects in sync, in real time, with low latency
+
+**Project Length**<br>
+
+**350** hours
+
+**Difficulty**<br>
+
+**High**
+
+**Coding Mentors**<br>
+[Walter Bender](https://github.com/walterbender/)
+[Devin Ulibarri](https://github.com/pikurasa/)
 
 -------------
 

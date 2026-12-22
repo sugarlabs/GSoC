@@ -6,7 +6,6 @@
 * [Music Blocks Visualizer](#music-blocks-visualizer)
 * [Music Blocks Advanced Examples](#music-blocks-advanced-examples)
 * [Music Blocks Maintenance](#music-blocks-maintenance)
-* [Music Blocks Graphics](#music-blocks-graphics)
 * [Add real-time collaboration to Music Blocks](#add-real-time-collaboration-to-music-blocks)
 
 ------------
@@ -184,6 +183,9 @@ on the reviwers.
 We need some new ideas and cleaner implementations of our PR
 processes.
 
+We also need to replace some tired or abandoned libraries, especially
+`createjs`, which is unmaintained upstream.
+
 Release management is also impacted and should be addressed in your
 proposal.
 
@@ -195,33 +197,6 @@ proposal.
   [Om Santosh Suneri](https://github.com/omsuneri)<br>
 
 -------------
-
-## Music Blocks Graphics
-
-**Prerequisites**
- - Proficiency in **JavaScript**
- - Proficiency with Music Blocks
-
-**Description**<br>
-
-Music Blocks has a dependency on createjs, an unmaintained graphics
-engine. We'd like to replace it with something well maintained. But
-above and beyond that, there are numerous issues with block rendering
-in Music Blocks. Perhaps the most annoying is that the blocks and
-their connections all line up on pixel boundaries so when you zoom to
-non-integer scales, the blocks don't align properly. There are also
-issues with performance -- rendering is slow -- and the fact that the
-CSS support is incomplete. This project would involve an overhaul of
-the graphics components of Music Blocks. (Note: it is OK to lean in on
-the work being done for MB-v4.)
-
-**Project Length**: **75** hours<br>
-
-**Difficulty**: **Medium**<br>
-
-**Coding Mentors**: [Walter Bender](https://github.com/walterbender/)
-
-------------
 
 # Add real-time collaboration to Music Blocks
 

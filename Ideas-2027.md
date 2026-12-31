@@ -7,6 +7,9 @@
 * [Music Blocks Advanced Examples](#music-blocks-advanced-examples)
 * [Music Blocks Maintenance](#music-blocks-maintenance)
 * [Add real-time collaboration to Music Blocks](#add-real-time-collaboration-to-music-blocks)
+* [Music Blocks Ensemble Studio](#music-blocks-ensemble-studio)
+* [Music Blocks Time Worlds](#music-blocks-time-worlds)
+* [Music Blocks Performance Observatory](#music-blocks-performance-observatory)
 
 ------------
 
@@ -229,6 +232,98 @@ Specifically, we would be working toward accomplishing the following:
 **Coding Mentors**<br>
 [Walter Bender](https://github.com/walterbender/)
 [Devin Ulibarri](https://github.com/pikurasa/)
+
+-------------
+
+## Music Blocks Ensemble Studio
+
+A studio for building a band whose players listen, answer and coordinate.
+
+**Prerequisites**: JavaScript, Music Blocks, and an interest in how programs run side by side
+
+**Description**<br>
+
+In Music Blocks, each mouse plays its own part. A mouse can signal another, but the signal is only a name and cannot say what was played.
+
+Ensemble Studio is a new workspace for musical conversations. A student sets up the players, decides who answers whom and how, then watches the band perform. The studio writes ordinary Music Blocks code, so students can open it, learn from it and change it.
+
+The goals are:
+
+ - Band setup: add players and give each an instrument and a part
+ - Conversation rules: repeat, reverse, invert or transpose what another player sent
+ - Coordination: take turns, wait for several players and start together on the beat
+ - Live view: see who is playing, who is waiting and what was passed on
+ - Safety: stop endless reply loops and explain why a player is stuck
+ - Example pieces, tests and documentation
+
+**The hard part**: passing played music between programs running side by side, while keeping every reply in time.
+
+**Project Length**: **350** hours<br>
+
+**Difficulty**: **Hard**<br>
+
+**Coding Mentors**:
+
+-------------
+
+## Music Blocks Time Worlds
+
+Let students design musical time itself: cycles, layers and changing speed.
+
+**Prerequisites**: JavaScript, Music Blocks and basic rhythm
+
+**Description**<br>
+
+Music Blocks already lets students set a meter and a tempo. It is harder to design a repeating rhythm cycle of their own, or to change speed smoothly.
+
+The idea is to let students build their own musical time. They could define a cycle, such as 16 beats with chosen accents, and place music inside it. They could also let one voice slowly speed up and then meet the others again.
+
+The goals are:
+
+ - Blocks to create and name a rhythm cycle
+ - Blocks to speed up or slow down smoothly
+ - A way to tell when two cycles meet
+ - A small panel to set a cycle's length and accents
+ - Example projects and documentation
+
+**The hard part**: changing speed during playback without voices drifting apart, and keeping exports correct.
+
+**Project Length**: **350** hours<br>
+
+**Difficulty**: **Hard**<br>
+
+**Coding Mentors**:
+
+-------------
+
+## Music Blocks Performance Observatory
+
+An early warning system that catches slowdowns before they reach students.
+
+**Prerequisites**: JavaScript, Music Blocks, testing and GitHub Actions
+
+**Description**<br>
+
+Many small changes make Music Blocks faster, but a later change can quietly undo them. My GSoC 2026 project measured and fixed several slow parts. This idea is the next step: keep it fast.
+
+The idea is to check speed automatically on every proposed change and say clearly what became slower. It would build on the 2026 benchmarks and on [PerfSense](https://github.com/ssz2605/PerfSense-AI), a tool that compares repeated runs to tell real slowdowns from random noise. No AI is needed.
+
+The goals are:
+
+ - A light performance report that is off by default and costs nothing when off
+ - Measures for project loading, smooth playback, long pauses and memory
+ - A set of 6 to 8 sample projects, small and large
+ - Checks that stay reliable on noisy shared test machines
+ - A simple report on each pull request (proposed change)
+ - Three real slow spots fixed, with before and after results
+
+**The hard part**: telling a real slowdown from random noise on shared test machines, and tracing it to its cause.
+
+**Project Length**: **175** hours<br>
+
+**Difficulty**: **Medium**<br>
+
+**Coding Mentors**:
 
 -------------
 
